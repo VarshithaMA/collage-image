@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>औषधि संग्रह</title>
+  <style>
+    :root {
+      --gap: 4px; /* small gap between photos */
+      --bg: #000;
+      --caption-color: #ff0000;
+      --caption-font: 700 24px/1.2 "Noto Sans Devanagari", "Arial", sans-serif; /* larger font */
+    }
+
+    html, body {
+      margin: 0;
+      background: var(--bg);
+      color: #fff;
+      font-family: "Noto Sans Devanagari", Arial, sans-serif;
+    }
+
+    /* Title bar */
+    header {
+      background: #000;
+      text-align: center;
+      padding: 8px 0;
+      border-bottom: 2px solid #ff0000;
+    }
+
+    header h1 {
+      color: #ff0000;
+      font-size: 26px;
+      margin: 0;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 0;
+    }
+
+    .collage {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: var(--gap);
+    }
+
+    .item {
+      position: relative;
+      overflow: hidden;
+      background: #111;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .item img {
+      width: 100%;
+      height: 230px; /* uniform height */
+      object-fit: cover;
+      display: block;
+    }
+
+    .caption {
+      text-align: center;
+      padding: 6px 0;
+      color: var(--caption-color);
+      font: var(--caption-font);
+    }
+
+    @media (max-width: 980px) {
+      .collage {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .item img {
+        height: 200px;
+      }
+    }
+
+    @media (max-width: 520px) {
+      header h1 { font-size: 20px; }
+      .caption { font-size: 18px; }
+      .item img { height: 160px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>अर्कादि गण
+</h1>
+  </header>
+
+  <div class="container">
+    <div class="collage">
+      <figure class="item">
+        <img src="C:\Users\Varshitha M A\OneDrive\Desktop\1.jpg" alt="Plant">
+        <figcaption class="caption">प्रत्यक्पुष्पी
+</figcaption>
+      </figure>
+
+      <figure class="item">
+        <img src="C:\Users\Varshitha M A\OneDrive\Desktop\2.jpg" alt="Plant">
+        <figcaption class="caption">श्वेता
+</figcaption>
+      </figure>
+
+      <figure class="item">
+        <img src="C:\Users\Varshitha M A\OneDrive\Desktop\3.jpg" alt="Plant">
+        <figcaption class="caption">वृश्चिकाली
+</figcaption>
+      </figure>
+
+      <figure class="item">
+        <img src="C:\Users\Varshitha M A\OneDrive\Desktop\4.jpg" alt="Plant">
+        <figcaption class="caption">रास्ना
+</figcaption>
+      </figure>
+
+     <figure class="item">
+        <img src="C:\Users\Varshitha M A\OneDrive\Desktop\5.jpg" alt="Plant">
+        <figcaption class="caption">अलर्का
+</figcaption>
+      </figure>
+
+      <figure class="item">
+        <img src="C:\Users\Varshitha M A\OneDrive\Desktop\6.jpg" alt="Plant">
+        <figcaption class="caption">अर्का
+</figcaption>
+      </figure>
+
+      
+    </div>
+  </div>
+</body>
+</html>
